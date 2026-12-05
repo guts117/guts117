@@ -5,15 +5,13 @@
 
 ### Welcome to my GitHub 👋
 
-I work in the field of games and robotics.
+I work in the field of video games and robotics.
 
 My expertise is in graphics/physics simulation.
 
-I am studying hard to expand my expertise in the field of computer vision and artificial intelligence within the field of graphics/physics simulation.
+I am actively trying to expand my expertise in the field of ML and AI.
 
 I love reading a lot of software engineering books.
-
-I'm also contributing to my own private repo which is a modern 3D Simulation Engine.
 
 Get to know my work more:
 - [Portfolio](https://sway.office.com/G4AYAklOG6mUVWbk?ref=Link&loc=mysways)
